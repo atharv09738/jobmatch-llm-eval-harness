@@ -1,0 +1,29 @@
+{
+  "judge": "z-ai glm-4-plus",
+  "system": "agent-current",
+  "generated_at": "2026-12-15T05:30:42+00:00",
+  "cases_total": 48,
+  "cases_judged_by_llm": 45,
+  "offline_fallbacks": 3,
+  "aggregate": {
+    "cases": 48.0,
+    "p5": 0.475,
+    "recall5": 0.7791,
+    "mrr": 0.9062,
+    "hit5": 0.9583,
+    "compliance": 0.75,
+    "warning_coverage": 0.75,
+    "violations": 24.0,
+    "forbidden_present": 24.0,
+    "rubric_faithfulness": 4.271,
+    "rubric_dealbreaker": 3.854,
+    "rubric_reason": 3.062,
+    "rubric_overall": 3.521,
+    "judged_cases": 48.0,
+    "latency_p50_ms": 1.089,
+    "latency_p95_ms": 1.187,
+    "judge_fallbacks": 3.0,
+    "judge_calls": 45.0
+  },
+  "note": "3 cases (GC-046, GC-047, GC-048) fell back to the offline judge after HTTP 429 from the z-ai CLI. Scores are means over all 48 cases; fallback judgements are marked judge=offline-fallback in the full run."
+}

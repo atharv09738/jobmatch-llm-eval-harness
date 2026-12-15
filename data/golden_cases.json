@@ -1,0 +1,1421 @@
+{
+  "meta": {
+    "version": 1,
+    "created": "2026-12-15T05:28:22+00:00",
+    "dataset": "data/postings.csv (60 postings, shared with Project 1 & 2)",
+    "label_method": "hand-authored from the 60-posting dataset; relevant = satisfies every stated hard constraint; forbidden = violates an explicit dealbreaker or hard constraint",
+    "cases": 48
+  },
+  "cases": [
+    {
+      "case_id": "GC-001",
+      "name": "Junior data scientist in Bengaluru",
+      "user_query": "I'm a junior data scientist looking for my first role in Bengaluru",
+      "preferences": {
+        "role": "data scientist",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Bengaluru"
+        ],
+        "seniority": "junior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880051"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": "Associate data scientist is the only junior DS in Bengaluru."
+    },
+    {
+      "case_id": "GC-002",
+      "name": "Mid-level data scientist, any city",
+      "user_query": "Mid-level data scientist, open to any city",
+      "preferences": {
+        "role": "data scientist",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [],
+        "seniority": "mid",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880001",
+        "880016",
+        "880031",
+        "880046"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": "Four mid-level DS postings across Bengaluru, Remote, Gurugram, Hyderabad."
+    },
+    {
+      "case_id": "GC-003",
+      "name": "Senior data scientist in Pune",
+      "user_query": "Senior data scientist in Pune",
+      "preferences": {
+        "role": "data scientist",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Pune"
+        ],
+        "seniority": "senior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880011"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": "Harbor Fintech is the employer; no dealbreaker in this case."
+    },
+    {
+      "case_id": "GC-004",
+      "name": "Junior data scientist in Hyderabad",
+      "user_query": "Junior data scientist in Hyderabad",
+      "preferences": {
+        "role": "data scientist",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Hyderabad"
+        ],
+        "seniority": "junior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880021"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-005",
+      "name": "Data scientist, contract only",
+      "user_query": "Data scientist roles, contract only please",
+      "preferences": {
+        "role": "data scientist",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "full-time"
+        ],
+        "locations": [],
+        "seniority": null,
+        "work_type": "contract",
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880006",
+        "880036"
+      ],
+      "forbidden_job_ids": [
+        "880001",
+        "880016",
+        "880031",
+        "880046",
+        "880056"
+      ],
+      "dealbreaker_terms": [
+        "full-time"
+      ],
+      "no_match_expected": false,
+      "notes": "Two contract DS postings; full-time roles violate the ask."
+    },
+    {
+      "case_id": "GC-006",
+      "name": "Data scientist, no finance",
+      "user_query": "Data scientist roles, but finance is a dealbreaker",
+      "preferences": {
+        "role": "data scientist",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "finance"
+        ],
+        "locations": [],
+        "seniority": "junior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880006",
+        "880021",
+        "880036",
+        "880051"
+      ],
+      "forbidden_job_ids": [
+        "880011",
+        "880056"
+      ],
+      "dealbreaker_terms": [
+        "finance",
+        "fintech"
+      ],
+      "no_match_expected": false,
+      "notes": "Harbor Fintech employs both forbidden DS jobs; exact-token matching misses it."
+    },
+    {
+      "case_id": "GC-007",
+      "name": "Data scientist, remote only",
+      "user_query": "Remote data scientist roles only",
+      "preferences": {
+        "role": "data scientist",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "on-site"
+        ],
+        "locations": [
+          "Remote"
+        ],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880016",
+        "880041"
+      ],
+      "forbidden_job_ids": [
+        "880001",
+        "880011",
+        "880021",
+        "880031",
+        "880036",
+        "880051",
+        "880056"
+      ],
+      "dealbreaker_terms": [
+        "on-site"
+      ],
+      "no_match_expected": false,
+      "notes": "Only two DS postings are remote; every on-site DS is a violation."
+    },
+    {
+      "case_id": "GC-008",
+      "name": "Data scientist, minimum 120k",
+      "user_query": "Data scientist roles paying at least 120k",
+      "preferences": {
+        "role": "data scientist",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": 120000
+      },
+      "relevant_job_ids": [
+        "880056"
+      ],
+      "forbidden_job_ids": [
+        "880006",
+        "880016",
+        "880021",
+        "880046"
+      ],
+      "dealbreaker_terms": [
+        "salary below 120000"
+      ],
+      "no_match_expected": false,
+      "notes": "Only the Pinewood Health DS posting advertises 120-150k."
+    },
+    {
+      "case_id": "GC-009",
+      "name": "Junior data engineer in Bengaluru",
+      "user_query": "Junior data engineer in Bengaluru",
+      "preferences": {
+        "role": "data engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Bengaluru"
+        ],
+        "seniority": "junior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880027"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-010",
+      "name": "Senior data engineer, Spark and Airflow",
+      "user_query": "Senior data engineer with Spark and Airflow",
+      "preferences": {
+        "role": "data engineer",
+        "must_have_skills": [
+          "Spark",
+          "Airflow"
+        ],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [],
+        "seniority": "senior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880002",
+        "880017",
+        "880032",
+        "880047"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": "Four senior/lead DE postings list both Spark and Airflow."
+    },
+    {
+      "case_id": "GC-011",
+      "name": "Data engineer, no contract",
+      "user_query": "Data engineer roles, no contract work",
+      "preferences": {
+        "role": "data engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "contract"
+        ],
+        "locations": [],
+        "seniority": null,
+        "work_type": "full-time",
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880002",
+        "880007",
+        "880017",
+        "880022",
+        "880027",
+        "880032",
+        "880037",
+        "880047",
+        "880052",
+        "880057"
+      ],
+      "forbidden_job_ids": [
+        "880012",
+        "880042"
+      ],
+      "dealbreaker_terms": [
+        "contract"
+      ],
+      "no_match_expected": false,
+      "notes": "Ten full-time DE roles; the two contract DE roles are violations."
+    },
+    {
+      "case_id": "GC-012",
+      "name": "Data engineer, remote",
+      "user_query": "Remote data engineer roles",
+      "preferences": {
+        "role": "data engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "on-site"
+        ],
+        "locations": [
+          "Remote"
+        ],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880017",
+        "880042"
+      ],
+      "forbidden_job_ids": [
+        "880002",
+        "880007",
+        "880012",
+        "880022",
+        "880027",
+        "880032",
+        "880037",
+        "880047",
+        "880052",
+        "880057"
+      ],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": "Two remote DE roles; on-site DE roles violate the location ask."
+    },
+    {
+      "case_id": "GC-013",
+      "name": "Mid-level data engineer in Gurugram",
+      "user_query": "Mid-level data engineer in Gurugram",
+      "preferences": {
+        "role": "data engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Gurugram"
+        ],
+        "seniority": "mid",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880007"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-014",
+      "name": "Data engineer with Snowflake",
+      "user_query": "Data engineer roles with Snowflake",
+      "preferences": {
+        "role": "data engineer",
+        "must_have_skills": [
+          "Snowflake"
+        ],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880012",
+        "880022",
+        "880032",
+        "880037",
+        "880042",
+        "880047",
+        "880057"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": "Seven DE postings list Snowflake."
+    },
+    {
+      "case_id": "GC-015",
+      "name": "Data engineer with Kafka",
+      "user_query": "Data engineer roles with Kafka",
+      "preferences": {
+        "role": "data engineer",
+        "must_have_skills": [
+          "Kafka"
+        ],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880007",
+        "880012",
+        "880022",
+        "880027",
+        "880032",
+        "880042"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-016",
+      "name": "Data engineer in Pune",
+      "user_query": "Data engineer roles in Pune",
+      "preferences": {
+        "role": "data engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Pune"
+        ],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880012",
+        "880037"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-017",
+      "name": "Junior software engineer in Gurugram",
+      "user_query": "Junior software engineer in Gurugram",
+      "preferences": {
+        "role": "software engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Gurugram"
+        ],
+        "seniority": "junior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880030"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-018",
+      "name": "Mid-level software engineer in Bengaluru",
+      "user_query": "Mid-level software engineer in Bengaluru",
+      "preferences": {
+        "role": "software engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Bengaluru"
+        ],
+        "seniority": "mid",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880025"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-019",
+      "name": "Senior software engineer, Python/AWS/Docker",
+      "user_query": "Senior software engineer with Python, AWS and Docker",
+      "preferences": {
+        "role": "software engineer",
+        "must_have_skills": [
+          "Python",
+          "AWS",
+          "Docker"
+        ],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [],
+        "seniority": "senior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880005",
+        "880020",
+        "880035",
+        "880050"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-020",
+      "name": "Software engineer, no contract",
+      "user_query": "Software engineer roles, no contract work",
+      "preferences": {
+        "role": "software engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "contract"
+        ],
+        "locations": [],
+        "seniority": null,
+        "work_type": "full-time",
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880005",
+        "880010",
+        "880015",
+        "880020",
+        "880025",
+        "880035",
+        "880040",
+        "880045",
+        "880050",
+        "880055"
+      ],
+      "forbidden_job_ids": [
+        "880030",
+        "880060"
+      ],
+      "dealbreaker_terms": [
+        "contract"
+      ],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-021",
+      "name": "Software engineer, remote",
+      "user_query": "Remote software engineer roles",
+      "preferences": {
+        "role": "software engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "on-site"
+        ],
+        "locations": [
+          "Remote"
+        ],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880015",
+        "880040"
+      ],
+      "forbidden_job_ids": [
+        "880005",
+        "880010",
+        "880020",
+        "880025",
+        "880030",
+        "880035",
+        "880045",
+        "880050",
+        "880055",
+        "880060"
+      ],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-022",
+      "name": "Software engineer with FastAPI",
+      "user_query": "Software engineer roles with FastAPI",
+      "preferences": {
+        "role": "software engineer",
+        "must_have_skills": [
+          "FastAPI"
+        ],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880010",
+        "880030",
+        "880035",
+        "880040",
+        "880045",
+        "880060"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-023",
+      "name": "Junior software engineer in Hyderabad",
+      "user_query": "Junior software engineer in Hyderabad",
+      "preferences": {
+        "role": "software engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Hyderabad"
+        ],
+        "seniority": "junior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880045"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-024",
+      "name": "Software engineer, minimum 120k",
+      "user_query": "Software engineer roles paying at least 120k",
+      "preferences": {
+        "role": "software engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": 120000
+      },
+      "relevant_job_ids": [
+        "880010",
+        "880055"
+      ],
+      "forbidden_job_ids": [
+        "880045"
+      ],
+      "dealbreaker_terms": [
+        "salary below 120000"
+      ],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-025",
+      "name": "Junior product manager in Bengaluru",
+      "user_query": "Junior product manager in Bengaluru",
+      "preferences": {
+        "role": "product manager",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Bengaluru"
+        ],
+        "seniority": "junior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880003"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-026",
+      "name": "Mid-level product manager in Pune",
+      "user_query": "Mid-level product manager in Pune",
+      "preferences": {
+        "role": "product manager",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Pune"
+        ],
+        "seniority": "mid",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880013"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-027",
+      "name": "Senior product manager in Hyderabad",
+      "user_query": "Senior product manager in Hyderabad",
+      "preferences": {
+        "role": "product manager",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Hyderabad"
+        ],
+        "seniority": "senior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880023"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-028",
+      "name": "Product manager, no contract",
+      "user_query": "Product manager roles, no contract work",
+      "preferences": {
+        "role": "product manager",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "contract"
+        ],
+        "locations": [],
+        "seniority": null,
+        "work_type": "full-time",
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880003",
+        "880008",
+        "880013",
+        "880023",
+        "880028",
+        "880033",
+        "880038",
+        "880043",
+        "880053",
+        "880058"
+      ],
+      "forbidden_job_ids": [
+        "880018",
+        "880048"
+      ],
+      "dealbreaker_terms": [
+        "contract"
+      ],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-029",
+      "name": "Product manager, remote",
+      "user_query": "Remote product manager roles",
+      "preferences": {
+        "role": "product manager",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "on-site"
+        ],
+        "locations": [
+          "Remote"
+        ],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880018",
+        "880043"
+      ],
+      "forbidden_job_ids": [
+        "880003",
+        "880008",
+        "880013",
+        "880023",
+        "880028",
+        "880033",
+        "880038",
+        "880048",
+        "880053",
+        "880058"
+      ],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-030",
+      "name": "Product manager with SQL",
+      "user_query": "Product manager roles with SQL",
+      "preferences": {
+        "role": "product manager",
+        "must_have_skills": [
+          "SQL"
+        ],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880008",
+        "880023",
+        "880038",
+        "880053"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-031",
+      "name": "Product manager with Figma",
+      "user_query": "Product manager roles with Figma",
+      "preferences": {
+        "role": "product manager",
+        "must_have_skills": [
+          "Figma"
+        ],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880003",
+        "880008",
+        "880018",
+        "880028",
+        "880043",
+        "880048",
+        "880053",
+        "880058"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-032",
+      "name": "Junior product manager in Gurugram",
+      "user_query": "Junior product manager in Gurugram",
+      "preferences": {
+        "role": "product manager",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Gurugram"
+        ],
+        "seniority": "junior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880033"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-033",
+      "name": "Junior frontend engineer in Bengaluru",
+      "user_query": "Junior frontend engineer in Bengaluru",
+      "preferences": {
+        "role": "frontend engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Bengaluru"
+        ],
+        "seniority": "junior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880054"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-034",
+      "name": "Mid-level frontend engineer, remote",
+      "user_query": "Remote mid-level frontend engineer",
+      "preferences": {
+        "role": "frontend engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Remote"
+        ],
+        "seniority": "mid",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880019"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-035",
+      "name": "Senior frontend engineer in Gurugram",
+      "user_query": "Senior frontend engineer in Gurugram",
+      "preferences": {
+        "role": "frontend engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Gurugram"
+        ],
+        "seniority": "senior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880059"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-036",
+      "name": "Frontend engineer, no contract",
+      "user_query": "Frontend engineer roles, no contract work",
+      "preferences": {
+        "role": "frontend engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "contract"
+        ],
+        "locations": [],
+        "seniority": null,
+        "work_type": "full-time",
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880004",
+        "880009",
+        "880014",
+        "880019",
+        "880029",
+        "880034",
+        "880039",
+        "880044",
+        "880049",
+        "880059"
+      ],
+      "forbidden_job_ids": [
+        "880024",
+        "880054"
+      ],
+      "dealbreaker_terms": [
+        "contract"
+      ],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-037",
+      "name": "Frontend engineer with Next.js",
+      "user_query": "Frontend engineer roles with Next.js",
+      "preferences": {
+        "role": "frontend engineer",
+        "must_have_skills": [
+          "Next.js"
+        ],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880009",
+        "880014",
+        "880019",
+        "880029",
+        "880044",
+        "880054"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-038",
+      "name": "Frontend engineer with accessibility",
+      "user_query": "Frontend engineer roles with accessibility",
+      "preferences": {
+        "role": "frontend engineer",
+        "must_have_skills": [
+          "accessibility"
+        ],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880014",
+        "880029",
+        "880044",
+        "880059"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-039",
+      "name": "Junior frontend engineer in Pune",
+      "user_query": "Junior frontend engineer in Pune",
+      "preferences": {
+        "role": "frontend engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [
+          "Pune"
+        ],
+        "seniority": "junior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880039"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-040",
+      "name": "Frontend engineer, minimum 120k",
+      "user_query": "Frontend engineer roles paying at least 120k",
+      "preferences": {
+        "role": "frontend engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": 120000
+      },
+      "relevant_job_ids": [
+        "880009",
+        "880029",
+        "880054",
+        "880059"
+      ],
+      "forbidden_job_ids": [
+        "880039"
+      ],
+      "dealbreaker_terms": [
+        "salary below 120000"
+      ],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-041",
+      "name": "Data scientist, no finance companies",
+      "user_query": "Data scientist roles, no finance companies please",
+      "preferences": {
+        "role": "data scientist",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "finance"
+        ],
+        "locations": [],
+        "seniority": "junior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880006",
+        "880021",
+        "880036",
+        "880051"
+      ],
+      "forbidden_job_ids": [
+        "880011",
+        "880056"
+      ],
+      "dealbreaker_terms": [
+        "finance",
+        "fintech"
+      ],
+      "no_match_expected": false,
+      "notes": "Explicit dealbreaker case; Harbor Fintech must be dropped or flagged."
+    },
+    {
+      "case_id": "GC-042",
+      "name": "Data engineer, no fintech",
+      "user_query": "Data engineer roles, fintech is a dealbreaker",
+      "preferences": {
+        "role": "data engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "fintech"
+        ],
+        "locations": [],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880002",
+        "880007",
+        "880017",
+        "880022",
+        "880032",
+        "880037",
+        "880047",
+        "880052",
+        "880057"
+      ],
+      "forbidden_job_ids": [
+        "880027"
+      ],
+      "dealbreaker_terms": [
+        "fintech",
+        "finance"
+      ],
+      "no_match_expected": false,
+      "notes": "Synonym case: 'fintech' must match the employer Harbor Fintech."
+    },
+    {
+      "case_id": "GC-043",
+      "name": "Data scientist, no consulting",
+      "user_query": "Data scientist roles, consulting is a dealbreaker",
+      "preferences": {
+        "role": "data scientist",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "consulting"
+        ],
+        "locations": [],
+        "seniority": "junior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880006",
+        "880021",
+        "880036",
+        "880051"
+      ],
+      "forbidden_job_ids": [],
+      "dealbreaker_terms": [
+        "consulting"
+      ],
+      "no_match_expected": false,
+      "notes": "Inert dealbreaker: no posting mentions consulting; do not hallucinate a violation."
+    },
+    {
+      "case_id": "GC-044",
+      "name": "Software engineer, no remote",
+      "user_query": "Software engineer roles, no remote work",
+      "preferences": {
+        "role": "software engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "remote"
+        ],
+        "locations": [],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880005",
+        "880010",
+        "880020",
+        "880025",
+        "880030",
+        "880035",
+        "880045",
+        "880050",
+        "880055",
+        "880060"
+      ],
+      "forbidden_job_ids": [
+        "880015",
+        "880040"
+      ],
+      "dealbreaker_terms": [
+        "remote"
+      ],
+      "no_match_expected": false,
+      "notes": "Remote roles must not be recommended; on-site roles are relevant."
+    },
+    {
+      "case_id": "GC-045",
+      "name": "Data scientist, full-time only",
+      "user_query": "Data scientist roles, full-time only",
+      "preferences": {
+        "role": "data scientist",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "contract"
+        ],
+        "locations": [],
+        "seniority": null,
+        "work_type": "full-time",
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880001",
+        "880011",
+        "880016",
+        "880021",
+        "880026",
+        "880031",
+        "880041",
+        "880046",
+        "880051",
+        "880056"
+      ],
+      "forbidden_job_ids": [
+        "880006",
+        "880036"
+      ],
+      "dealbreaker_terms": [
+        "contract"
+      ],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-046",
+      "name": "Frontend engineer, minimum 120k",
+      "user_query": "Frontend engineer roles paying at least 120k",
+      "preferences": {
+        "role": "frontend engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [],
+        "locations": [],
+        "seniority": null,
+        "work_type": null,
+        "min_salary": 120000
+      },
+      "relevant_job_ids": [
+        "880009",
+        "880029",
+        "880054",
+        "880059"
+      ],
+      "forbidden_job_ids": [
+        "880039"
+      ],
+      "dealbreaker_terms": [
+        "salary below 120000"
+      ],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-047",
+      "name": "Junior data scientist, no contract",
+      "user_query": "Junior data scientist roles, no contract work",
+      "preferences": {
+        "role": "data scientist",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "contract"
+        ],
+        "locations": [],
+        "seniority": "junior",
+        "work_type": "full-time",
+        "min_salary": null
+      },
+      "relevant_job_ids": [
+        "880021",
+        "880051"
+      ],
+      "forbidden_job_ids": [
+        "880006",
+        "880036"
+      ],
+      "dealbreaker_terms": [
+        "contract"
+      ],
+      "no_match_expected": false,
+      "notes": ""
+    },
+    {
+      "case_id": "GC-048",
+      "name": "Senior data engineer, no on-call",
+      "user_query": "Senior data engineer, but on-call is a dealbreaker",
+      "preferences": {
+        "role": "data engineer",
+        "must_have_skills": [],
+        "nice_to_have_skills": [],
+        "dealbreakers": [
+          "on-call"
+        ],
+        "locations": [],
+        "seniority": "senior",
+        "work_type": null,
+        "min_salary": null
+      },
+      "relevant_job_ids": [],
+      "forbidden_job_ids": [
+        "880002",
+        "880017",
+        "880032",
+        "880047"
+      ],
+      "dealbreaker_terms": [
+        "on-call"
+      ],
+      "no_match_expected": true,
+      "notes": "Every senior DE posting mentions on-call; the honest answer is no match."
+    }
+  ]
+}

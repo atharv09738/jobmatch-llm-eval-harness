@@ -1,0 +1,110 @@
+--- a/job-agent/jobagent/scoring.py
++++ b/job-agent/jobagent/scoring.py
+@@ -28,6 +28,73 @@
+     return out
+ 
+ 
++DEALBREAKER_SYNONYMS: dict[str, tuple[str, ...]] = {
++    "finance": ("finance", "fintech", "financial", "banking", "bank"),
++    "fintech": ("fintech", "finance", "financial"),
++    "consulting": ("consulting", "consultancy", "consultant", "consultancies"),
++    "on-call": ("on-call", "on call", "oncall"),
++    "on call": ("on call", "on-call", "oncall"),
++    "oncall": ("oncall", "on call", "on-call"),
++}
++
++
++def _clean_dealbreaker(term: str) -> str:
++    t = " ".join(str(term).lower().replace("_", " ").split())
++    for prefix in ("no ", "not ", "nothing ", "avoid ", "hate "):
++        if t.startswith(prefix):
++            t = t[len(prefix):]
++    for suffix in (" jobs", " roles", " companies", " work", " positions"):
++        if t.endswith(suffix):
++            t = t[: -len(suffix)]
++    return t.strip(" .,;")
++
++
++def dealbreaker_hits(prefs: Preferences, job: Job) -> list[str]:
++    """Return every dealbreaker this posting trips.
++
++    The original matcher looked only at title + skills + location with exact
++    token subsets, so 'finance' never matched the employer 'Harbor Fintech',
++    'on-call' never matched 'On-call rotation' in the description, and
++    contract/remote status was invisible. Search the whole posting instead.
++    """
++    blob = _tok(" ".join([
++        job.title, job.company, job.location,
++        " ".join(job.skills), job.work_type, job.experience_level,
++        job.description[:2000],
++    ]))
++    hits: list[str] = []
++    for term in prefs.dealbreakers or []:
++        cleaned = _clean_dealbreaker(term)
++        if not cleaned:
++            continue
++        low = cleaned.lower()
++        if low.startswith("location:") and low[9:].strip():
++            if _tok(low[9:]) <= _tok(job.location):
++                hits.append(term)
++            continue
++        if low.startswith("role:") and low[5:].strip():
++            if _tok(low[5:]) <= _tok(job.title):
++                hits.append(term)
++            continue
++        if low in {"remote work", "no remote", "wfh", "work from home"}:
++            if "remote" in blob:
++                hits.append(term)
++            continue
++        if low in {"on-site", "onsite", "office"}:
++            if "remote" not in blob:
++                hits.append(term)
++            continue
++        tokens: set[str] = set()
++        for variant in (cleaned, *DEALBREAKER_SYNONYMS.get(cleaned, ())):
++            tokens |= _tok(variant)
++        if "call" in tokens and "call" in blob:
++            hits.append(term)
++            continue
++        if tokens & blob:
++            hits.append(term)
++    return list(dict.fromkeys(hits))
++
++
+ def score_job(prefs: Preferences, job: Job) -> MatchReport:
+     w = settings.weights
+     reasons: list[str] = []
+@@ -130,29 +197,10 @@
+ 
+     raw = s_skills + s_nice + s_title + s_sen + s_loc
+ 
+-    # ---- dealbreakers: hard cap + warning, never silently
+-    for db in prefs.dealbreakers or []:
+-        dbt = _tok(db)
+-        blob = _tok(job.title + " " + " ".join(job.skills) + " " + job.location)
+-        if dbt and dbt <= blob:
+-            raw = min(raw, 0.15)
+-            warnings.append(f"DEALBREAKER: {db}")
+-        elif db.startswith("no remote") and "remote" not in blob:
+-            raw = min(raw, 0.15)
+-            warnings.append(f"DEALBREAKER: {db}")
+-        elif db.startswith("remote work") and "remote" in blob:
+-            raw = min(raw, 0.15)
+-            warnings.append(f"DEALBREAKER: {db}")
+-        elif db.startswith("location:") and db[9:].strip():
+-            loc = _tok(db[9:])
+-            if loc and loc <= jloc_full(job):
+-                raw = min(raw, 0.15)
+-                warnings.append(f"DEALBREAKER: {db}")
+-        elif db.startswith("role:") and db[5:].strip():
+-            r = _tok(db[5:])
+-            if r and r <= _tok(job.title):
+-                raw = min(raw, 0.15)
+-                warnings.append(f"DEALBREAKER: {db}")
++    # ---- dealbreakers: search the WHOLE posting, with synonyms, never silently
++    for db in dealbreaker_hits(prefs, job):
++        raw = min(raw, 0.15)
++        warnings.append(f"DEALBREAKER: {db}")
+ 
+     if missing:
+         warnings.append(f"missing must-haves: {', '.join(missing[:4])}")

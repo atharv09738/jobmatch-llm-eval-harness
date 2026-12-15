@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# Environment / secrets
+.env
+
+# Judge scratch files (scorecards and eval JSON are tracked)
+artifacts/tmp/
+artifacts/judge_cache.json
+
+# OS
+.DS_Store
+Thumbs.db

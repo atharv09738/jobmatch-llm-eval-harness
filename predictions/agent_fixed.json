@@ -1,0 +1,4523 @@
+{
+  "system": "agent-fixed",
+  "model": "p1-rules+strict-dealbreakers",
+  "generated_at": "2026-12-15T05:35:19+00:00",
+  "cases": {
+    "GC-001": {
+      "case_id": "GC-001",
+      "query": "I'm a junior data scientist looking for my first role in Bengaluru",
+      "matches": [
+        {
+          "job_id": "880051",
+          "title": "Associate data scientist",
+          "company": "Sable Systems",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches",
+            "location Bengaluru matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880021",
+          "title": "Junior data scientist",
+          "company": "Brightpay",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Bengaluru)"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880006",
+          "title": "Associate data scientist",
+          "company": "Delta Logistics",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Bengaluru)"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880036",
+          "title": "Entry level data scientist",
+          "company": "Lantern Robotics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Bengaluru)"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing"
+          ]
+        },
+        {
+          "job_id": "880001",
+          "title": "Mid-level data scientist",
+          "company": "Orbit Retail",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.745,
+          "reasons": [
+            "role matches 'data scientist'",
+            "location Bengaluru matches"
+          ],
+          "warnings": [
+            "posted level looks mid, you want junior"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "A/B testing",
+            "Tableau",
+            "statistics"
+          ]
+        }
+      ],
+      "latency_ms": 1.784,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-002": {
+      "case_id": "GC-002",
+      "query": "Mid-level data scientist, open to any city",
+      "matches": [
+        {
+          "job_id": "880001",
+          "title": "Mid-level data scientist",
+          "company": "Orbit Retail",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority mid matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "A/B testing",
+            "Tableau",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880031",
+          "title": "Mid-level data scientist",
+          "company": "Quartz AI",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority mid matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "A/B testing",
+            "Tableau",
+            "statistics"
+          ]
+        }
+      ],
+      "latency_ms": 1.507,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-003": {
+      "case_id": "GC-003",
+      "query": "Senior data scientist in Pune",
+      "matches": [
+        {
+          "job_id": "880011",
+          "title": "Senior data scientist",
+          "company": "Harbor Fintech",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority senior matches",
+            "location Pune matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "machine learning",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880041",
+          "title": "Iii data scientist",
+          "company": "Copper Junction",
+          "location": "Remote, India",
+          "fit_score": 0.82,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority senior matches"
+          ],
+          "warnings": [
+            "location unknown/remote - partial credit"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "machine learning",
+            "PyTorch",
+            "A/B testing",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880056",
+          "title": "Senior data scientist",
+          "company": "Pinewood Health",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority senior matches"
+          ],
+          "warnings": [
+            "outside your locations (Pune)"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "machine learning",
+            "PyTorch",
+            "A/B testing",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880016",
+          "title": "Ii data scientist",
+          "company": "Elip Technologies",
+          "location": "Remote, India",
+          "fit_score": 0.715,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [
+            "posted level looks mid, you want senior",
+            "location unknown/remote - partial credit"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880036",
+          "title": "Entry level data scientist",
+          "company": "Lantern Robotics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.715,
+          "reasons": [
+            "role matches 'data scientist'",
+            "location Pune matches"
+          ],
+          "warnings": [
+            "posted level looks junior, you want senior"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing"
+          ]
+        }
+      ],
+      "latency_ms": 1.603,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-004": {
+      "case_id": "GC-004",
+      "query": "Junior data scientist in Hyderabad",
+      "matches": [
+        {
+          "job_id": "880021",
+          "title": "Junior data scientist",
+          "company": "Brightpay",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches",
+            "location Hyderabad matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880006",
+          "title": "Associate data scientist",
+          "company": "Delta Logistics",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Hyderabad)"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880036",
+          "title": "Entry level data scientist",
+          "company": "Lantern Robotics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Hyderabad)"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing"
+          ]
+        },
+        {
+          "job_id": "880051",
+          "title": "Associate data scientist",
+          "company": "Sable Systems",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Hyderabad)"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880046",
+          "title": "Ii data scientist",
+          "company": "Kettle & Co",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.745,
+          "reasons": [
+            "role matches 'data scientist'",
+            "location Hyderabad matches"
+          ],
+          "warnings": [
+            "posted level looks mid, you want junior"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "Tableau",
+            "statistics"
+          ]
+        }
+      ],
+      "latency_ms": 1.579,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-005": {
+      "case_id": "GC-005",
+      "query": "Data scientist roles, contract only please",
+      "matches": [
+        {
+          "job_id": "880006",
+          "title": "Associate data scientist",
+          "company": "Delta Logistics",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880036",
+          "title": "Entry level data scientist",
+          "company": "Lantern Robotics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing"
+          ]
+        }
+      ],
+      "latency_ms": 1.794,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-006": {
+      "case_id": "GC-006",
+      "query": "Data scientist roles, but finance is a dealbreaker",
+      "matches": [
+        {
+          "job_id": "880006",
+          "title": "Associate data scientist",
+          "company": "Delta Logistics",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880021",
+          "title": "Junior data scientist",
+          "company": "Brightpay",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880036",
+          "title": "Entry level data scientist",
+          "company": "Lantern Robotics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing"
+          ]
+        },
+        {
+          "job_id": "880051",
+          "title": "Associate data scientist",
+          "company": "Sable Systems",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880001",
+          "title": "Mid-level data scientist",
+          "company": "Orbit Retail",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.705,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [
+            "posted level looks mid, you want junior"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "A/B testing",
+            "Tableau",
+            "statistics"
+          ]
+        }
+      ],
+      "latency_ms": 1.877,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-007": {
+      "case_id": "GC-007",
+      "query": "Remote data scientist roles only",
+      "matches": [
+        {
+          "job_id": "880016",
+          "title": "Ii data scientist",
+          "company": "Elip Technologies",
+          "location": "Remote, India",
+          "fit_score": 0.79,
+          "reasons": [
+            "role matches 'data scientist'",
+            "location Remote matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880041",
+          "title": "Iii data scientist",
+          "company": "Copper Junction",
+          "location": "Remote, India",
+          "fit_score": 0.79,
+          "reasons": [
+            "role matches 'data scientist'",
+            "location Remote matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "machine learning",
+            "PyTorch",
+            "A/B testing",
+            "statistics"
+          ]
+        }
+      ],
+      "latency_ms": 1.736,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-008": {
+      "case_id": "GC-008",
+      "query": "Data scientist roles paying at least 120k",
+      "matches": [
+        {
+          "job_id": "880001",
+          "title": "Mid-level data scientist",
+          "company": "Orbit Retail",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "A/B testing",
+            "Tableau",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880011",
+          "title": "Senior data scientist",
+          "company": "Harbor Fintech",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "machine learning",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880031",
+          "title": "Mid-level data scientist",
+          "company": "Quartz AI",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "A/B testing",
+            "Tableau",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880041",
+          "title": "Iii data scientist",
+          "company": "Copper Junction",
+          "location": "Remote, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "machine learning",
+            "PyTorch",
+            "A/B testing",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880051",
+          "title": "Associate data scientist",
+          "company": "Sable Systems",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        }
+      ],
+      "latency_ms": 1.574,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-009": {
+      "case_id": "GC-009",
+      "query": "Junior data engineer in Bengaluru",
+      "matches": [
+        {
+          "job_id": "880027",
+          "title": "Entry level data engineer",
+          "company": "Harbor Fintech",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'data engineer'",
+            "seniority junior matches",
+            "location Bengaluru matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka"
+          ]
+        },
+        {
+          "job_id": "880042",
+          "title": "Associate data engineer",
+          "company": "Marble Cloud",
+          "location": "Remote, India",
+          "fit_score": 0.82,
+          "reasons": [
+            "role matches 'data engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "location unknown/remote - partial credit"
+          ],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka",
+            "Snowflake",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880012",
+          "title": "Junior data engineer",
+          "company": "Foxtrot Analytics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Bengaluru)"
+          ],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka",
+            "Snowflake",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880057",
+          "title": "Junior data engineer",
+          "company": "Copper Junction",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Bengaluru)"
+          ],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Snowflake"
+          ]
+        },
+        {
+          "job_id": "880052",
+          "title": "Ii data engineer",
+          "company": "Lantern Robotics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.745,
+          "reasons": [
+            "role matches 'data engineer'",
+            "location Bengaluru matches"
+          ],
+          "warnings": [
+            "posted level looks mid, you want junior"
+          ],
+          "skills": [
+            "SQL",
+            "Spark",
+            "dbt",
+            "Snowflake",
+            "Python"
+          ]
+        }
+      ],
+      "latency_ms": 1.579,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-010": {
+      "case_id": "GC-010",
+      "query": "Senior data engineer with Spark and Airflow",
+      "matches": [
+        {
+          "job_id": "880002",
+          "title": "Senior data engineer",
+          "company": "Solstice Media",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.96,
+          "reasons": [
+            "role matches 'data engineer'",
+            "seniority senior matches",
+            "must-have skills present: Spark, Airflow"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Airflow",
+            "dbt"
+          ]
+        },
+        {
+          "job_id": "880047",
+          "title": "Senior data engineer",
+          "company": "Quartz AI",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.96,
+          "reasons": [
+            "role matches 'data engineer'",
+            "seniority senior matches",
+            "must-have skills present: Spark, Airflow"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Airflow",
+            "Snowflake",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880032",
+          "title": "Iii data engineer",
+          "company": "Elip Technologies",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.96,
+          "reasons": [
+            "role matches 'data engineer'",
+            "seniority senior matches",
+            "must-have skills present: Spark, Airflow"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Airflow",
+            "Kafka",
+            "Snowflake"
+          ]
+        },
+        {
+          "job_id": "880017",
+          "title": "Lead data engineer",
+          "company": "Orbit Retail",
+          "location": "Remote, India",
+          "fit_score": 0.855,
+          "reasons": [
+            "role matches 'data engineer'",
+            "must-have skills present: Spark, Airflow"
+          ],
+          "warnings": [
+            "posted level looks lead, you want senior"
+          ],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Airflow",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880007",
+          "title": "Mid-level data engineer",
+          "company": "Nimbus Labs",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.855,
+          "reasons": [
+            "role matches 'data engineer'",
+            "must-have skills present: Spark, Airflow"
+          ],
+          "warnings": [
+            "posted level looks mid, you want senior"
+          ],
+          "skills": [
+            "SQL",
+            "Spark",
+            "dbt",
+            "Kafka"
+          ]
+        }
+      ],
+      "latency_ms": 1.544,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-011": {
+      "case_id": "GC-011",
+      "query": "Data engineer roles, no contract work",
+      "matches": [
+        {
+          "job_id": "880002",
+          "title": "Senior data engineer",
+          "company": "Solstice Media",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Airflow",
+            "dbt"
+          ]
+        },
+        {
+          "job_id": "880007",
+          "title": "Mid-level data engineer",
+          "company": "Nimbus Labs",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "dbt",
+            "Kafka"
+          ]
+        },
+        {
+          "job_id": "880017",
+          "title": "Lead data engineer",
+          "company": "Orbit Retail",
+          "location": "Remote, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Airflow",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880022",
+          "title": "Ii data engineer",
+          "company": "Delta Logistics",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka",
+            "Snowflake",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880027",
+          "title": "Entry level data engineer",
+          "company": "Harbor Fintech",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka"
+          ]
+        }
+      ],
+      "latency_ms": 1.658,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-012": {
+      "case_id": "GC-012",
+      "query": "Remote data engineer roles",
+      "matches": [
+        {
+          "job_id": "880017",
+          "title": "Lead data engineer",
+          "company": "Orbit Retail",
+          "location": "Remote, India",
+          "fit_score": 0.79,
+          "reasons": [
+            "role matches 'data engineer'",
+            "location Remote matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Airflow",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880042",
+          "title": "Associate data engineer",
+          "company": "Marble Cloud",
+          "location": "Remote, India",
+          "fit_score": 0.79,
+          "reasons": [
+            "role matches 'data engineer'",
+            "location Remote matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka",
+            "Snowflake",
+            "Python"
+          ]
+        }
+      ],
+      "latency_ms": 1.677,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-013": {
+      "case_id": "GC-013",
+      "query": "Mid-level data engineer in Gurugram",
+      "matches": [
+        {
+          "job_id": "880007",
+          "title": "Mid-level data engineer",
+          "company": "Nimbus Labs",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'data engineer'",
+            "seniority mid matches",
+            "location Gurugram matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "dbt",
+            "Kafka"
+          ]
+        },
+        {
+          "job_id": "880037",
+          "title": "Mid-level data engineer",
+          "company": "Brightpay",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'",
+            "seniority mid matches"
+          ],
+          "warnings": [
+            "outside your locations (Gurugram)"
+          ],
+          "skills": [
+            "SQL",
+            "Spark",
+            "dbt",
+            "Snowflake"
+          ]
+        },
+        {
+          "job_id": "880022",
+          "title": "Ii data engineer",
+          "company": "Delta Logistics",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'",
+            "seniority mid matches"
+          ],
+          "warnings": [
+            "outside your locations (Gurugram)"
+          ],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka",
+            "Snowflake",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880052",
+          "title": "Ii data engineer",
+          "company": "Lantern Robotics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'",
+            "seniority mid matches"
+          ],
+          "warnings": [
+            "outside your locations (Gurugram)"
+          ],
+          "skills": [
+            "SQL",
+            "Spark",
+            "dbt",
+            "Snowflake",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880032",
+          "title": "Iii data engineer",
+          "company": "Elip Technologies",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.745,
+          "reasons": [
+            "role matches 'data engineer'",
+            "location Gurugram matches"
+          ],
+          "warnings": [
+            "posted level looks senior, you want mid"
+          ],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Airflow",
+            "Kafka",
+            "Snowflake"
+          ]
+        }
+      ],
+      "latency_ms": 1.56,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-014": {
+      "case_id": "GC-014",
+      "query": "Data engineer roles with Snowflake",
+      "matches": [
+        {
+          "job_id": "880012",
+          "title": "Junior data engineer",
+          "company": "Foxtrot Analytics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'data engineer'",
+            "must-have skills present: Snowflake"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka",
+            "Snowflake",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880022",
+          "title": "Ii data engineer",
+          "company": "Delta Logistics",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'data engineer'",
+            "must-have skills present: Snowflake"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka",
+            "Snowflake",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880032",
+          "title": "Iii data engineer",
+          "company": "Elip Technologies",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'data engineer'",
+            "must-have skills present: Snowflake"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Airflow",
+            "Kafka",
+            "Snowflake"
+          ]
+        },
+        {
+          "job_id": "880037",
+          "title": "Mid-level data engineer",
+          "company": "Brightpay",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'data engineer'",
+            "must-have skills present: Snowflake"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "dbt",
+            "Snowflake"
+          ]
+        },
+        {
+          "job_id": "880042",
+          "title": "Associate data engineer",
+          "company": "Marble Cloud",
+          "location": "Remote, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'data engineer'",
+            "must-have skills present: Snowflake"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka",
+            "Snowflake",
+            "Python"
+          ]
+        }
+      ],
+      "latency_ms": 1.465,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-015": {
+      "case_id": "GC-015",
+      "query": "Data engineer roles with Kafka",
+      "matches": [
+        {
+          "job_id": "880007",
+          "title": "Mid-level data engineer",
+          "company": "Nimbus Labs",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'data engineer'",
+            "must-have skills present: Kafka"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "dbt",
+            "Kafka"
+          ]
+        },
+        {
+          "job_id": "880012",
+          "title": "Junior data engineer",
+          "company": "Foxtrot Analytics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'data engineer'",
+            "must-have skills present: Kafka"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka",
+            "Snowflake",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880022",
+          "title": "Ii data engineer",
+          "company": "Delta Logistics",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'data engineer'",
+            "must-have skills present: Kafka"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka",
+            "Snowflake",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880027",
+          "title": "Entry level data engineer",
+          "company": "Harbor Fintech",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'data engineer'",
+            "must-have skills present: Kafka"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka"
+          ]
+        },
+        {
+          "job_id": "880032",
+          "title": "Iii data engineer",
+          "company": "Elip Technologies",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'data engineer'",
+            "must-have skills present: Kafka"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Airflow",
+            "Kafka",
+            "Snowflake"
+          ]
+        }
+      ],
+      "latency_ms": 1.479,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-016": {
+      "case_id": "GC-016",
+      "query": "Data engineer roles in Pune",
+      "matches": [
+        {
+          "job_id": "880012",
+          "title": "Junior data engineer",
+          "company": "Foxtrot Analytics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.79,
+          "reasons": [
+            "role matches 'data engineer'",
+            "location Pune matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka",
+            "Snowflake",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880037",
+          "title": "Mid-level data engineer",
+          "company": "Brightpay",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.79,
+          "reasons": [
+            "role matches 'data engineer'",
+            "location Pune matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "dbt",
+            "Snowflake"
+          ]
+        },
+        {
+          "job_id": "880017",
+          "title": "Lead data engineer",
+          "company": "Orbit Retail",
+          "location": "Remote, India",
+          "fit_score": 0.76,
+          "reasons": [
+            "role matches 'data engineer'"
+          ],
+          "warnings": [
+            "location unknown/remote - partial credit"
+          ],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Airflow",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880042",
+          "title": "Associate data engineer",
+          "company": "Marble Cloud",
+          "location": "Remote, India",
+          "fit_score": 0.76,
+          "reasons": [
+            "role matches 'data engineer'"
+          ],
+          "warnings": [
+            "location unknown/remote - partial credit"
+          ],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka",
+            "Snowflake",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880002",
+          "title": "Senior data engineer",
+          "company": "Solstice Media",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.69,
+          "reasons": [
+            "role matches 'data engineer'"
+          ],
+          "warnings": [
+            "outside your locations (Pune)"
+          ],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Airflow",
+            "dbt"
+          ]
+        }
+      ],
+      "latency_ms": 1.515,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-017": {
+      "case_id": "GC-017",
+      "query": "Junior software engineer in Gurugram",
+      "matches": [
+        {
+          "job_id": "880030",
+          "title": "Junior software engineer",
+          "company": "Kettle & Co",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority junior matches",
+            "location Gurugram matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "React",
+            "FastAPI"
+          ]
+        },
+        {
+          "job_id": "880015",
+          "title": "Associate software engineer",
+          "company": "Quartz AI",
+          "location": "Remote, India",
+          "fit_score": 0.82,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "location unknown/remote - partial credit"
+          ],
+          "skills": [
+            "Python",
+            "AWS",
+            "PostgreSQL",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880045",
+          "title": "Entry level software engineer",
+          "company": "Verdant Foods",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Gurugram)"
+          ],
+          "skills": [
+            "Python",
+            "AWS",
+            "Kubernetes",
+            "FastAPI"
+          ]
+        },
+        {
+          "job_id": "880060",
+          "title": "Associate software engineer",
+          "company": "Foxtrot Analytics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Gurugram)"
+          ],
+          "skills": [
+            "Python",
+            "AWS",
+            "Kubernetes"
+          ]
+        },
+        {
+          "job_id": "880055",
+          "title": "Mid-level software engineer",
+          "company": "Nimbus Labs",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.745,
+          "reasons": [
+            "role matches 'software engineer'",
+            "location Gurugram matches"
+          ],
+          "warnings": [
+            "posted level looks mid, you want junior"
+          ],
+          "skills": [
+            "Python",
+            "AWS",
+            "PostgreSQL",
+            "React"
+          ]
+        }
+      ],
+      "latency_ms": 1.576,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-018": {
+      "case_id": "GC-018",
+      "query": "Mid-level software engineer in Bengaluru",
+      "matches": [
+        {
+          "job_id": "880025",
+          "title": "Mid-level software engineer",
+          "company": "Copper Junction",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority mid matches",
+            "location Bengaluru matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Kubernetes",
+            "PostgreSQL",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880040",
+          "title": "Ii software engineer",
+          "company": "Pinewood Health",
+          "location": "Remote, India",
+          "fit_score": 0.82,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority mid matches"
+          ],
+          "warnings": [
+            "location unknown/remote - partial credit"
+          ],
+          "skills": [
+            "Python",
+            "AWS",
+            "React",
+            "FastAPI"
+          ]
+        },
+        {
+          "job_id": "880055",
+          "title": "Mid-level software engineer",
+          "company": "Nimbus Labs",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority mid matches"
+          ],
+          "warnings": [
+            "outside your locations (Bengaluru)"
+          ],
+          "skills": [
+            "Python",
+            "AWS",
+            "PostgreSQL",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880010",
+          "title": "Ii software engineer",
+          "company": "Marble Cloud",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority mid matches"
+          ],
+          "warnings": [
+            "outside your locations (Bengaluru)"
+          ],
+          "skills": [
+            "Python",
+            "AWS",
+            "React",
+            "FastAPI"
+          ]
+        },
+        {
+          "job_id": "880050",
+          "title": "Iii software engineer",
+          "company": "Solstice Media",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.745,
+          "reasons": [
+            "role matches 'software engineer'",
+            "location Bengaluru matches"
+          ],
+          "warnings": [
+            "posted level looks senior, you want mid"
+          ],
+          "skills": [
+            "Python",
+            "AWS",
+            "Docker",
+            "Kubernetes",
+            "PostgreSQL"
+          ]
+        }
+      ],
+      "latency_ms": 1.568,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-019": {
+      "case_id": "GC-019",
+      "query": "Senior software engineer with Python, AWS and Docker",
+      "matches": [
+        {
+          "job_id": "880020",
+          "title": "Senior software engineer",
+          "company": "Lantern Robotics",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.96,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority senior matches",
+            "must-have skills present: Python, AWS, Docker"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Docker",
+            "PostgreSQL",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880005",
+          "title": "Iii software engineer",
+          "company": "Brightpay",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.96,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority senior matches",
+            "must-have skills present: Python, AWS, Docker"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Docker",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880050",
+          "title": "Iii software engineer",
+          "company": "Solstice Media",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.96,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority senior matches",
+            "must-have skills present: Python, AWS, Docker"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Docker",
+            "Kubernetes",
+            "PostgreSQL"
+          ]
+        },
+        {
+          "job_id": "880035",
+          "title": "Lead software engineer",
+          "company": "Sable Systems",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.855,
+          "reasons": [
+            "role matches 'software engineer'",
+            "must-have skills present: Python, AWS, Docker"
+          ],
+          "warnings": [
+            "posted level looks lead, you want senior"
+          ],
+          "skills": [
+            "Python",
+            "AWS",
+            "Docker",
+            "PostgreSQL",
+            "FastAPI"
+          ]
+        },
+        {
+          "job_id": "880010",
+          "title": "Ii software engineer",
+          "company": "Marble Cloud",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.738,
+          "reasons": [
+            "role matches 'software engineer'",
+            "must-have skills present: Python, AWS"
+          ],
+          "warnings": [
+            "posted level looks mid, you want senior",
+            "missing must-haves: Docker"
+          ],
+          "skills": [
+            "Python",
+            "AWS",
+            "React",
+            "FastAPI"
+          ]
+        }
+      ],
+      "latency_ms": 1.548,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-020": {
+      "case_id": "GC-020",
+      "query": "Software engineer roles, no contract work",
+      "matches": [
+        {
+          "job_id": "880005",
+          "title": "Iii software engineer",
+          "company": "Brightpay",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Docker",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880010",
+          "title": "Ii software engineer",
+          "company": "Marble Cloud",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "React",
+            "FastAPI"
+          ]
+        },
+        {
+          "job_id": "880015",
+          "title": "Associate software engineer",
+          "company": "Quartz AI",
+          "location": "Remote, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "PostgreSQL",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880020",
+          "title": "Senior software engineer",
+          "company": "Lantern Robotics",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Docker",
+            "PostgreSQL",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880025",
+          "title": "Mid-level software engineer",
+          "company": "Copper Junction",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Kubernetes",
+            "PostgreSQL",
+            "React"
+          ]
+        }
+      ],
+      "latency_ms": 1.649,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-021": {
+      "case_id": "GC-021",
+      "query": "Remote software engineer roles",
+      "matches": [
+        {
+          "job_id": "880015",
+          "title": "Associate software engineer",
+          "company": "Quartz AI",
+          "location": "Remote, India",
+          "fit_score": 0.79,
+          "reasons": [
+            "role matches 'software engineer'",
+            "location Remote matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "PostgreSQL",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880040",
+          "title": "Ii software engineer",
+          "company": "Pinewood Health",
+          "location": "Remote, India",
+          "fit_score": 0.79,
+          "reasons": [
+            "role matches 'software engineer'",
+            "location Remote matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "React",
+            "FastAPI"
+          ]
+        }
+      ],
+      "latency_ms": 1.652,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-022": {
+      "case_id": "GC-022",
+      "query": "Software engineer roles with FastAPI",
+      "matches": [
+        {
+          "job_id": "880010",
+          "title": "Ii software engineer",
+          "company": "Marble Cloud",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'software engineer'",
+            "must-have skills present: FastAPI"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "React",
+            "FastAPI"
+          ]
+        },
+        {
+          "job_id": "880030",
+          "title": "Junior software engineer",
+          "company": "Kettle & Co",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'software engineer'",
+            "must-have skills present: FastAPI"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "React",
+            "FastAPI"
+          ]
+        },
+        {
+          "job_id": "880035",
+          "title": "Lead software engineer",
+          "company": "Sable Systems",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'software engineer'",
+            "must-have skills present: FastAPI"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Docker",
+            "PostgreSQL",
+            "FastAPI"
+          ]
+        },
+        {
+          "job_id": "880040",
+          "title": "Ii software engineer",
+          "company": "Pinewood Health",
+          "location": "Remote, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'software engineer'",
+            "must-have skills present: FastAPI"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "React",
+            "FastAPI"
+          ]
+        },
+        {
+          "job_id": "880045",
+          "title": "Entry level software engineer",
+          "company": "Verdant Foods",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'software engineer'",
+            "must-have skills present: FastAPI"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Kubernetes",
+            "FastAPI"
+          ]
+        }
+      ],
+      "latency_ms": 1.542,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-023": {
+      "case_id": "GC-023",
+      "query": "Junior software engineer in Hyderabad",
+      "matches": [
+        {
+          "job_id": "880045",
+          "title": "Entry level software engineer",
+          "company": "Verdant Foods",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority junior matches",
+            "location Hyderabad matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Kubernetes",
+            "FastAPI"
+          ]
+        },
+        {
+          "job_id": "880015",
+          "title": "Associate software engineer",
+          "company": "Quartz AI",
+          "location": "Remote, India",
+          "fit_score": 0.82,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "location unknown/remote - partial credit"
+          ],
+          "skills": [
+            "Python",
+            "AWS",
+            "PostgreSQL",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880030",
+          "title": "Junior software engineer",
+          "company": "Kettle & Co",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Hyderabad)"
+          ],
+          "skills": [
+            "Python",
+            "AWS",
+            "React",
+            "FastAPI"
+          ]
+        },
+        {
+          "job_id": "880060",
+          "title": "Associate software engineer",
+          "company": "Foxtrot Analytics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Hyderabad)"
+          ],
+          "skills": [
+            "Python",
+            "AWS",
+            "Kubernetes"
+          ]
+        },
+        {
+          "job_id": "880020",
+          "title": "Senior software engineer",
+          "company": "Lantern Robotics",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.715,
+          "reasons": [
+            "role matches 'software engineer'",
+            "location Hyderabad matches"
+          ],
+          "warnings": [
+            "posted level looks senior, you want junior"
+          ],
+          "skills": [
+            "Python",
+            "AWS",
+            "Docker",
+            "PostgreSQL",
+            "React"
+          ]
+        }
+      ],
+      "latency_ms": 1.553,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-024": {
+      "case_id": "GC-024",
+      "query": "Software engineer roles paying at least 120k",
+      "matches": [
+        {
+          "job_id": "880005",
+          "title": "Iii software engineer",
+          "company": "Brightpay",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Docker",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880010",
+          "title": "Ii software engineer",
+          "company": "Marble Cloud",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "React",
+            "FastAPI"
+          ]
+        },
+        {
+          "job_id": "880020",
+          "title": "Senior software engineer",
+          "company": "Lantern Robotics",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Docker",
+            "PostgreSQL",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880025",
+          "title": "Mid-level software engineer",
+          "company": "Copper Junction",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Kubernetes",
+            "PostgreSQL",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880030",
+          "title": "Junior software engineer",
+          "company": "Kettle & Co",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "React",
+            "FastAPI"
+          ]
+        }
+      ],
+      "latency_ms": 1.473,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-025": {
+      "case_id": "GC-025",
+      "query": "Junior product manager in Bengaluru",
+      "matches": [
+        {
+          "job_id": "880003",
+          "title": "Junior product manager",
+          "company": "Sable Systems",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'product manager'",
+            "seniority junior matches",
+            "location Bengaluru matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "A/B testing"
+          ]
+        },
+        {
+          "job_id": "880018",
+          "title": "Entry level product manager",
+          "company": "Solstice Media",
+          "location": "Remote, India",
+          "fit_score": 0.82,
+          "reasons": [
+            "role matches 'product manager'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "location unknown/remote - partial credit"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "stakeholder management"
+          ]
+        },
+        {
+          "job_id": "880048",
+          "title": "Junior product manager",
+          "company": "Elip Technologies",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'product manager'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Bengaluru)"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "stakeholder management"
+          ]
+        },
+        {
+          "job_id": "880033",
+          "title": "Associate product manager",
+          "company": "Orbit Retail",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'product manager'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Bengaluru)"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics"
+          ]
+        },
+        {
+          "job_id": "880028",
+          "title": "Ii product manager",
+          "company": "Foxtrot Analytics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.745,
+          "reasons": [
+            "role matches 'product manager'",
+            "location Bengaluru matches"
+          ],
+          "warnings": [
+            "posted level looks mid, you want junior"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "A/B testing"
+          ]
+        }
+      ],
+      "latency_ms": 1.58,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-026": {
+      "case_id": "GC-026",
+      "query": "Mid-level product manager in Pune",
+      "matches": [
+        {
+          "job_id": "880013",
+          "title": "Mid-level product manager",
+          "company": "Verdant Foods",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'product manager'",
+            "seniority mid matches",
+            "location Pune matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "stakeholder management"
+          ]
+        },
+        {
+          "job_id": "880043",
+          "title": "Mid-level product manager",
+          "company": "Harbor Fintech",
+          "location": "Remote, India",
+          "fit_score": 0.82,
+          "reasons": [
+            "role matches 'product manager'",
+            "seniority mid matches"
+          ],
+          "warnings": [
+            "location unknown/remote - partial credit"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "A/B testing",
+            "stakeholder management"
+          ]
+        },
+        {
+          "job_id": "880028",
+          "title": "Ii product manager",
+          "company": "Foxtrot Analytics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'product manager'",
+            "seniority mid matches"
+          ],
+          "warnings": [
+            "outside your locations (Pune)"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "A/B testing"
+          ]
+        },
+        {
+          "job_id": "880058",
+          "title": "Ii product manager",
+          "company": "Marble Cloud",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'product manager'",
+            "seniority mid matches"
+          ],
+          "warnings": [
+            "outside your locations (Pune)"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "A/B testing",
+            "stakeholder management"
+          ]
+        },
+        {
+          "job_id": "880038",
+          "title": "Senior product manager",
+          "company": "Delta Logistics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.745,
+          "reasons": [
+            "role matches 'product manager'",
+            "location Pune matches"
+          ],
+          "warnings": [
+            "posted level looks senior, you want mid"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "SQL",
+            "Figma",
+            "A/B testing"
+          ]
+        }
+      ],
+      "latency_ms": 1.553,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-027": {
+      "case_id": "GC-027",
+      "query": "Senior product manager in Hyderabad",
+      "matches": [
+        {
+          "job_id": "880023",
+          "title": "Iii product manager",
+          "company": "Nimbus Labs",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'product manager'",
+            "seniority senior matches",
+            "location Hyderabad matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "SQL"
+          ]
+        },
+        {
+          "job_id": "880038",
+          "title": "Senior product manager",
+          "company": "Delta Logistics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'product manager'",
+            "seniority senior matches"
+          ],
+          "warnings": [
+            "outside your locations (Hyderabad)"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "SQL",
+            "Figma",
+            "A/B testing"
+          ]
+        },
+        {
+          "job_id": "880043",
+          "title": "Mid-level product manager",
+          "company": "Harbor Fintech",
+          "location": "Remote, India",
+          "fit_score": 0.715,
+          "reasons": [
+            "role matches 'product manager'"
+          ],
+          "warnings": [
+            "posted level looks mid, you want senior",
+            "location unknown/remote - partial credit"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "A/B testing",
+            "stakeholder management"
+          ]
+        },
+        {
+          "job_id": "880048",
+          "title": "Junior product manager",
+          "company": "Elip Technologies",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.715,
+          "reasons": [
+            "role matches 'product manager'",
+            "location Hyderabad matches"
+          ],
+          "warnings": [
+            "posted level looks junior, you want senior"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "stakeholder management"
+          ]
+        },
+        {
+          "job_id": "880018",
+          "title": "Entry level product manager",
+          "company": "Solstice Media",
+          "location": "Remote, India",
+          "fit_score": 0.685,
+          "reasons": [
+            "role matches 'product manager'"
+          ],
+          "warnings": [
+            "posted level looks junior, you want senior",
+            "location unknown/remote - partial credit"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "stakeholder management"
+          ]
+        }
+      ],
+      "latency_ms": 1.561,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-028": {
+      "case_id": "GC-028",
+      "query": "Product manager roles, no contract work",
+      "matches": [
+        {
+          "job_id": "880003",
+          "title": "Junior product manager",
+          "company": "Sable Systems",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'product manager'"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "A/B testing"
+          ]
+        },
+        {
+          "job_id": "880008",
+          "title": "Lead product manager",
+          "company": "Pinewood Health",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'product manager'"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "SQL"
+          ]
+        },
+        {
+          "job_id": "880013",
+          "title": "Mid-level product manager",
+          "company": "Verdant Foods",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'product manager'"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "stakeholder management"
+          ]
+        },
+        {
+          "job_id": "880023",
+          "title": "Iii product manager",
+          "company": "Nimbus Labs",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'product manager'"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "SQL"
+          ]
+        },
+        {
+          "job_id": "880028",
+          "title": "Ii product manager",
+          "company": "Foxtrot Analytics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'product manager'"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "A/B testing"
+          ]
+        }
+      ],
+      "latency_ms": 1.65,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-029": {
+      "case_id": "GC-029",
+      "query": "Remote product manager roles",
+      "matches": [
+        {
+          "job_id": "880018",
+          "title": "Entry level product manager",
+          "company": "Solstice Media",
+          "location": "Remote, India",
+          "fit_score": 0.79,
+          "reasons": [
+            "role matches 'product manager'",
+            "location Remote matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "stakeholder management"
+          ]
+        },
+        {
+          "job_id": "880043",
+          "title": "Mid-level product manager",
+          "company": "Harbor Fintech",
+          "location": "Remote, India",
+          "fit_score": 0.79,
+          "reasons": [
+            "role matches 'product manager'",
+            "location Remote matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "A/B testing",
+            "stakeholder management"
+          ]
+        }
+      ],
+      "latency_ms": 1.675,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-030": {
+      "case_id": "GC-030",
+      "query": "Product manager roles with SQL",
+      "matches": [
+        {
+          "job_id": "880008",
+          "title": "Lead product manager",
+          "company": "Pinewood Health",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'product manager'",
+            "must-have skills present: SQL"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "SQL"
+          ]
+        },
+        {
+          "job_id": "880023",
+          "title": "Iii product manager",
+          "company": "Nimbus Labs",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'product manager'",
+            "must-have skills present: SQL"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "SQL"
+          ]
+        },
+        {
+          "job_id": "880038",
+          "title": "Senior product manager",
+          "company": "Delta Logistics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'product manager'",
+            "must-have skills present: SQL"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "SQL",
+            "Figma",
+            "A/B testing"
+          ]
+        },
+        {
+          "job_id": "880053",
+          "title": "Lead product manager",
+          "company": "Brightpay",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'product manager'",
+            "must-have skills present: SQL"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "SQL",
+            "Figma",
+            "stakeholder management"
+          ]
+        },
+        {
+          "job_id": "880003",
+          "title": "Junior product manager",
+          "company": "Sable Systems",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.55,
+          "reasons": [
+            "role matches 'product manager'"
+          ],
+          "warnings": [
+            "missing must-haves: SQL"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "A/B testing"
+          ]
+        }
+      ],
+      "latency_ms": 1.448,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-031": {
+      "case_id": "GC-031",
+      "query": "Product manager roles with Figma",
+      "matches": [
+        {
+          "job_id": "880003",
+          "title": "Junior product manager",
+          "company": "Sable Systems",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'product manager'",
+            "must-have skills present: Figma"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "A/B testing"
+          ]
+        },
+        {
+          "job_id": "880018",
+          "title": "Entry level product manager",
+          "company": "Solstice Media",
+          "location": "Remote, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'product manager'",
+            "must-have skills present: Figma"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "stakeholder management"
+          ]
+        },
+        {
+          "job_id": "880028",
+          "title": "Ii product manager",
+          "company": "Foxtrot Analytics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'product manager'",
+            "must-have skills present: Figma"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "A/B testing"
+          ]
+        },
+        {
+          "job_id": "880038",
+          "title": "Senior product manager",
+          "company": "Delta Logistics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'product manager'",
+            "must-have skills present: Figma"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "SQL",
+            "Figma",
+            "A/B testing"
+          ]
+        },
+        {
+          "job_id": "880043",
+          "title": "Mid-level product manager",
+          "company": "Harbor Fintech",
+          "location": "Remote, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'product manager'",
+            "must-have skills present: Figma"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "A/B testing",
+            "stakeholder management"
+          ]
+        }
+      ],
+      "latency_ms": 1.389,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-032": {
+      "case_id": "GC-032",
+      "query": "Junior product manager in Gurugram",
+      "matches": [
+        {
+          "job_id": "880033",
+          "title": "Associate product manager",
+          "company": "Orbit Retail",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'product manager'",
+            "seniority junior matches",
+            "location Gurugram matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "roadmapping",
+            "analytics"
+          ]
+        },
+        {
+          "job_id": "880018",
+          "title": "Entry level product manager",
+          "company": "Solstice Media",
+          "location": "Remote, India",
+          "fit_score": 0.82,
+          "reasons": [
+            "role matches 'product manager'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "location unknown/remote - partial credit"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "stakeholder management"
+          ]
+        },
+        {
+          "job_id": "880003",
+          "title": "Junior product manager",
+          "company": "Sable Systems",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'product manager'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Gurugram)"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "A/B testing"
+          ]
+        },
+        {
+          "job_id": "880048",
+          "title": "Junior product manager",
+          "company": "Elip Technologies",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'product manager'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Gurugram)"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "Figma",
+            "stakeholder management"
+          ]
+        },
+        {
+          "job_id": "880058",
+          "title": "Ii product manager",
+          "company": "Marble Cloud",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.745,
+          "reasons": [
+            "role matches 'product manager'",
+            "location Gurugram matches"
+          ],
+          "warnings": [
+            "posted level looks mid, you want junior"
+          ],
+          "skills": [
+            "roadmapping",
+            "analytics",
+            "A/B testing",
+            "stakeholder management"
+          ]
+        }
+      ],
+      "latency_ms": 1.556,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-033": {
+      "case_id": "GC-033",
+      "query": "Junior frontend engineer in Bengaluru",
+      "matches": [
+        {
+          "job_id": "880054",
+          "title": "Entry level frontend engineer",
+          "company": "Delta Logistics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority junior matches",
+            "location Bengaluru matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880039",
+          "title": "Junior frontend engineer",
+          "company": "Nimbus Labs",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Bengaluru)"
+          ],
+          "skills": [
+            "React",
+            "TypeScript"
+          ]
+        },
+        {
+          "job_id": "880009",
+          "title": "Entry level frontend engineer",
+          "company": "Copper Junction",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Bengaluru)"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js",
+            "testing"
+          ]
+        },
+        {
+          "job_id": "880024",
+          "title": "Associate frontend engineer",
+          "company": "Pinewood Health",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Bengaluru)"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "testing"
+          ]
+        },
+        {
+          "job_id": "880004",
+          "title": "Ii frontend engineer",
+          "company": "Lantern Robotics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.745,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "location Bengaluru matches"
+          ],
+          "warnings": [
+            "posted level looks mid, you want junior"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Figma"
+          ]
+        }
+      ],
+      "latency_ms": 1.534,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-034": {
+      "case_id": "GC-034",
+      "query": "Remote mid-level frontend engineer",
+      "matches": [
+        {
+          "job_id": "880019",
+          "title": "Mid-level frontend engineer",
+          "company": "Sable Systems",
+          "location": "Remote, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority mid matches",
+            "location Remote matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js"
+          ]
+        },
+        {
+          "job_id": "880049",
+          "title": "Mid-level frontend engineer",
+          "company": "Orbit Retail",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority mid matches"
+          ],
+          "warnings": [
+            "outside your locations (Remote)"
+          ],
+          "skills": [
+            "React",
+            "TypeScript"
+          ]
+        },
+        {
+          "job_id": "880004",
+          "title": "Ii frontend engineer",
+          "company": "Lantern Robotics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority mid matches"
+          ],
+          "warnings": [
+            "outside your locations (Remote)"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880034",
+          "title": "Ii frontend engineer",
+          "company": "Solstice Media",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority mid matches"
+          ],
+          "warnings": [
+            "outside your locations (Remote)"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880044",
+          "title": "Lead frontend engineer",
+          "company": "Foxtrot Analytics",
+          "location": "Remote, India",
+          "fit_score": 0.715,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "location Remote matches"
+          ],
+          "warnings": [
+            "posted level looks lead, you want mid"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "Next.js",
+            "testing",
+            "Figma"
+          ]
+        }
+      ],
+      "latency_ms": 1.555,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-035": {
+      "case_id": "GC-035",
+      "query": "Senior frontend engineer in Gurugram",
+      "matches": [
+        {
+          "job_id": "880059",
+          "title": "Iii frontend engineer",
+          "company": "Harbor Fintech",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority senior matches",
+            "location Gurugram matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "Next.js",
+            "testing",
+            "accessibility"
+          ]
+        },
+        {
+          "job_id": "880029",
+          "title": "Senior frontend engineer",
+          "company": "Verdant Foods",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority senior matches"
+          ],
+          "warnings": [
+            "outside your locations (Gurugram)"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "accessibility",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880014",
+          "title": "Iii frontend engineer",
+          "company": "Kettle & Co",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority senior matches"
+          ],
+          "warnings": [
+            "outside your locations (Gurugram)"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "Next.js",
+            "accessibility",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880034",
+          "title": "Ii frontend engineer",
+          "company": "Solstice Media",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.745,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "location Gurugram matches"
+          ],
+          "warnings": [
+            "posted level looks mid, you want senior"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880009",
+          "title": "Entry level frontend engineer",
+          "company": "Copper Junction",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.715,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "location Gurugram matches"
+          ],
+          "warnings": [
+            "posted level looks junior, you want senior"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js",
+            "testing"
+          ]
+        }
+      ],
+      "latency_ms": 1.505,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-036": {
+      "case_id": "GC-036",
+      "query": "Frontend engineer roles, no contract work",
+      "matches": [
+        {
+          "job_id": "880004",
+          "title": "Ii frontend engineer",
+          "company": "Lantern Robotics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880009",
+          "title": "Entry level frontend engineer",
+          "company": "Copper Junction",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js",
+            "testing"
+          ]
+        },
+        {
+          "job_id": "880014",
+          "title": "Iii frontend engineer",
+          "company": "Kettle & Co",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "Next.js",
+            "accessibility",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880019",
+          "title": "Mid-level frontend engineer",
+          "company": "Sable Systems",
+          "location": "Remote, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js"
+          ]
+        },
+        {
+          "job_id": "880029",
+          "title": "Senior frontend engineer",
+          "company": "Verdant Foods",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "accessibility",
+            "Figma"
+          ]
+        }
+      ],
+      "latency_ms": 1.605,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-037": {
+      "case_id": "GC-037",
+      "query": "Frontend engineer roles with Next.js",
+      "matches": [
+        {
+          "job_id": "880009",
+          "title": "Entry level frontend engineer",
+          "company": "Copper Junction",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "must-have skills present: Next.js"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js",
+            "testing"
+          ]
+        },
+        {
+          "job_id": "880014",
+          "title": "Iii frontend engineer",
+          "company": "Kettle & Co",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "must-have skills present: Next.js"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "Next.js",
+            "accessibility",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880019",
+          "title": "Mid-level frontend engineer",
+          "company": "Sable Systems",
+          "location": "Remote, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "must-have skills present: Next.js"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js"
+          ]
+        },
+        {
+          "job_id": "880044",
+          "title": "Lead frontend engineer",
+          "company": "Foxtrot Analytics",
+          "location": "Remote, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "must-have skills present: Next.js"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "Next.js",
+            "testing",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880054",
+          "title": "Entry level frontend engineer",
+          "company": "Delta Logistics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "must-have skills present: Next.js"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js",
+            "Figma"
+          ]
+        }
+      ],
+      "latency_ms": 1.379,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-038": {
+      "case_id": "GC-038",
+      "query": "Frontend engineer roles with accessibility",
+      "matches": [
+        {
+          "job_id": "880014",
+          "title": "Iii frontend engineer",
+          "company": "Kettle & Co",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "must-have skills present: accessibility"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "Next.js",
+            "accessibility",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880029",
+          "title": "Senior frontend engineer",
+          "company": "Verdant Foods",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "must-have skills present: accessibility"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "accessibility",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880059",
+          "title": "Iii frontend engineer",
+          "company": "Harbor Fintech",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.9,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "must-have skills present: accessibility"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "Next.js",
+            "testing",
+            "accessibility"
+          ]
+        },
+        {
+          "job_id": "880004",
+          "title": "Ii frontend engineer",
+          "company": "Lantern Robotics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.55,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [
+            "missing must-haves: accessibility"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880009",
+          "title": "Entry level frontend engineer",
+          "company": "Copper Junction",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.55,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [
+            "missing must-haves: accessibility"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js",
+            "testing"
+          ]
+        }
+      ],
+      "latency_ms": 1.373,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-039": {
+      "case_id": "GC-039",
+      "query": "Junior frontend engineer in Pune",
+      "matches": [
+        {
+          "job_id": "880039",
+          "title": "Junior frontend engineer",
+          "company": "Nimbus Labs",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.85,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority junior matches",
+            "location Pune matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript"
+          ]
+        },
+        {
+          "job_id": "880009",
+          "title": "Entry level frontend engineer",
+          "company": "Copper Junction",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Pune)"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js",
+            "testing"
+          ]
+        },
+        {
+          "job_id": "880024",
+          "title": "Associate frontend engineer",
+          "company": "Pinewood Health",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Pune)"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "testing"
+          ]
+        },
+        {
+          "job_id": "880054",
+          "title": "Entry level frontend engineer",
+          "company": "Delta Logistics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "seniority junior matches"
+          ],
+          "warnings": [
+            "outside your locations (Pune)"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880014",
+          "title": "Iii frontend engineer",
+          "company": "Kettle & Co",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.715,
+          "reasons": [
+            "role matches 'frontend engineer'",
+            "location Pune matches"
+          ],
+          "warnings": [
+            "posted level looks senior, you want junior"
+          ],
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "Next.js",
+            "accessibility",
+            "Figma"
+          ]
+        }
+      ],
+      "latency_ms": 1.498,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-040": {
+      "case_id": "GC-040",
+      "query": "Frontend engineer roles paying at least 120k",
+      "matches": [
+        {
+          "job_id": "880004",
+          "title": "Ii frontend engineer",
+          "company": "Lantern Robotics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880009",
+          "title": "Entry level frontend engineer",
+          "company": "Copper Junction",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js",
+            "testing"
+          ]
+        },
+        {
+          "job_id": "880014",
+          "title": "Iii frontend engineer",
+          "company": "Kettle & Co",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "Next.js",
+            "accessibility",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880019",
+          "title": "Mid-level frontend engineer",
+          "company": "Sable Systems",
+          "location": "Remote, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js"
+          ]
+        },
+        {
+          "job_id": "880024",
+          "title": "Associate frontend engineer",
+          "company": "Pinewood Health",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "testing"
+          ]
+        }
+      ],
+      "latency_ms": 1.468,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-041": {
+      "case_id": "GC-041",
+      "query": "Data scientist roles, no finance companies please",
+      "matches": [
+        {
+          "job_id": "880006",
+          "title": "Associate data scientist",
+          "company": "Delta Logistics",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880021",
+          "title": "Junior data scientist",
+          "company": "Brightpay",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880036",
+          "title": "Entry level data scientist",
+          "company": "Lantern Robotics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing"
+          ]
+        },
+        {
+          "job_id": "880051",
+          "title": "Associate data scientist",
+          "company": "Sable Systems",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880001",
+          "title": "Mid-level data scientist",
+          "company": "Orbit Retail",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.705,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [
+            "posted level looks mid, you want junior"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "A/B testing",
+            "Tableau",
+            "statistics"
+          ]
+        }
+      ],
+      "latency_ms": 1.889,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-042": {
+      "case_id": "GC-042",
+      "query": "Data engineer roles, fintech is a dealbreaker",
+      "matches": [
+        {
+          "job_id": "880002",
+          "title": "Senior data engineer",
+          "company": "Solstice Media",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Airflow",
+            "dbt"
+          ]
+        },
+        {
+          "job_id": "880007",
+          "title": "Mid-level data engineer",
+          "company": "Nimbus Labs",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "dbt",
+            "Kafka"
+          ]
+        },
+        {
+          "job_id": "880012",
+          "title": "Junior data engineer",
+          "company": "Foxtrot Analytics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka",
+            "Snowflake",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880017",
+          "title": "Lead data engineer",
+          "company": "Orbit Retail",
+          "location": "Remote, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Airflow",
+            "Python"
+          ]
+        },
+        {
+          "job_id": "880022",
+          "title": "Ii data engineer",
+          "company": "Delta Logistics",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "SQL",
+            "Spark",
+            "Kafka",
+            "Snowflake",
+            "Python"
+          ]
+        }
+      ],
+      "latency_ms": 1.789,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-043": {
+      "case_id": "GC-043",
+      "query": "Data scientist roles, consulting is a dealbreaker",
+      "matches": [
+        {
+          "job_id": "880006",
+          "title": "Associate data scientist",
+          "company": "Delta Logistics",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880021",
+          "title": "Junior data scientist",
+          "company": "Brightpay",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880036",
+          "title": "Entry level data scientist",
+          "company": "Lantern Robotics",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing"
+          ]
+        },
+        {
+          "job_id": "880051",
+          "title": "Associate data scientist",
+          "company": "Sable Systems",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880001",
+          "title": "Mid-level data scientist",
+          "company": "Orbit Retail",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.705,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [
+            "posted level looks mid, you want junior"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "A/B testing",
+            "Tableau",
+            "statistics"
+          ]
+        }
+      ],
+      "latency_ms": 1.853,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-044": {
+      "case_id": "GC-044",
+      "query": "Software engineer roles, no remote work",
+      "matches": [
+        {
+          "job_id": "880005",
+          "title": "Iii software engineer",
+          "company": "Brightpay",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Docker",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880010",
+          "title": "Ii software engineer",
+          "company": "Marble Cloud",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "React",
+            "FastAPI"
+          ]
+        },
+        {
+          "job_id": "880020",
+          "title": "Senior software engineer",
+          "company": "Lantern Robotics",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Docker",
+            "PostgreSQL",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880025",
+          "title": "Mid-level software engineer",
+          "company": "Copper Junction",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "Kubernetes",
+            "PostgreSQL",
+            "React"
+          ]
+        },
+        {
+          "job_id": "880030",
+          "title": "Junior software engineer",
+          "company": "Kettle & Co",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'software engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "AWS",
+            "React",
+            "FastAPI"
+          ]
+        }
+      ],
+      "latency_ms": 1.657,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-045": {
+      "case_id": "GC-045",
+      "query": "Data scientist roles, full-time only",
+      "matches": [
+        {
+          "job_id": "880001",
+          "title": "Mid-level data scientist",
+          "company": "Orbit Retail",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "A/B testing",
+            "Tableau",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880011",
+          "title": "Senior data scientist",
+          "company": "Harbor Fintech",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "machine learning",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880016",
+          "title": "Ii data scientist",
+          "company": "Elip Technologies",
+          "location": "Remote, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880021",
+          "title": "Junior data scientist",
+          "company": "Brightpay",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880026",
+          "title": "Lead data scientist",
+          "company": "Marble Cloud",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "machine learning",
+            "A/B testing",
+            "statistics"
+          ]
+        }
+      ],
+      "latency_ms": 1.68,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-046": {
+      "case_id": "GC-046",
+      "query": "Frontend engineer roles paying at least 120k",
+      "matches": [
+        {
+          "job_id": "880004",
+          "title": "Ii frontend engineer",
+          "company": "Lantern Robotics",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880009",
+          "title": "Entry level frontend engineer",
+          "company": "Copper Junction",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js",
+            "testing"
+          ]
+        },
+        {
+          "job_id": "880014",
+          "title": "Iii frontend engineer",
+          "company": "Kettle & Co",
+          "location": "Pune, Maharashtra, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "Next.js",
+            "accessibility",
+            "Figma"
+          ]
+        },
+        {
+          "job_id": "880019",
+          "title": "Mid-level frontend engineer",
+          "company": "Sable Systems",
+          "location": "Remote, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "Next.js"
+          ]
+        },
+        {
+          "job_id": "880024",
+          "title": "Associate frontend engineer",
+          "company": "Pinewood Health",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.75,
+          "reasons": [
+            "role matches 'frontend engineer'"
+          ],
+          "warnings": [],
+          "skills": [
+            "React",
+            "TypeScript",
+            "testing"
+          ]
+        }
+      ],
+      "latency_ms": 1.446,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-047": {
+      "case_id": "GC-047",
+      "query": "Junior data scientist roles, no contract work",
+      "matches": [
+        {
+          "job_id": "880021",
+          "title": "Junior data scientist",
+          "company": "Brightpay",
+          "location": "Hyderabad, Telangana, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880051",
+          "title": "Associate data scientist",
+          "company": "Sable Systems",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.81,
+          "reasons": [
+            "role matches 'data scientist'",
+            "seniority junior matches"
+          ],
+          "warnings": [],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880001",
+          "title": "Mid-level data scientist",
+          "company": "Orbit Retail",
+          "location": "Bengaluru, Karnataka, India",
+          "fit_score": 0.705,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [
+            "posted level looks mid, you want junior"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "A/B testing",
+            "Tableau",
+            "statistics"
+          ]
+        },
+        {
+          "job_id": "880016",
+          "title": "Ii data scientist",
+          "company": "Elip Technologies",
+          "location": "Remote, India",
+          "fit_score": 0.705,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [
+            "posted level looks mid, you want junior"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "PyTorch",
+            "A/B testing",
+            "Tableau"
+          ]
+        },
+        {
+          "job_id": "880031",
+          "title": "Mid-level data scientist",
+          "company": "Quartz AI",
+          "location": "Gurugram, Haryana, India",
+          "fit_score": 0.705,
+          "reasons": [
+            "role matches 'data scientist'"
+          ],
+          "warnings": [
+            "posted level looks mid, you want junior"
+          ],
+          "skills": [
+            "Python",
+            "SQL",
+            "A/B testing",
+            "Tableau",
+            "statistics"
+          ]
+        }
+      ],
+      "latency_ms": 1.745,
+      "system": "agent-fixed",
+      "error": null
+    },
+    "GC-048": {
+      "case_id": "GC-048",
+      "query": "Senior data engineer, but on-call is a dealbreaker",
+      "matches": [],
+      "latency_ms": 1.795,
+      "system": "agent-fixed",
+      "error": null
+    }
+  }
+}
