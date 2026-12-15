@@ -5,7 +5,7 @@
 It answers one question on every commit: *did the agent get better or worse, and can you prove it?*
 
 > **Part of the JobMatch system — three repos, one product.**
-> ① [jobmatch-agent](https://github.com/atharv09738/A-Conversational-Job-Match-Agent) — the conversational product · ② [jobmatch-search-engine](https://github.com/atharv09738/Semantic-Job-Search-and-Matching) — the retrieval engine · ③ **this repo — the quality gate**
+> ① [jobmatch-agent](https://github.com/atharv09738/jobmatch-agent) — the conversational product · ② [jobmatch-search-engine](https://github.com/atharv09738/jobmatch-search-engine) — the retrieval engine · ③ **this repo — the quality gate**
 
 - **48 hand-labelled golden cases**, including 20 with explicit dealbreaker violations and 1 honest no-match case.
 - **LLM-as-judge** with a written 1-5 rubric for faithfulness, dealbreaker compliance and reason quality.
@@ -16,8 +16,8 @@ It answers one question on every commit: *did the agent get better or worse, and
 
 | Layer | Repo | Role |
 |---|---|---|
-| ① Agent | [jobmatch-agent](https://github.com/atharv09738/A-Conversational-Job-Match-Agent) | Conversational product — persistent preferences, validated `MatchReport` output |
-| ② Search Engine | [jobmatch-search-engine](https://github.com/atharv09738/Semantic-Job-Search-and-Matching) | Retrieval brain — hybrid dense + BM25, RRF fusion, cross-encoder reranking, personalisation |
+| ① Agent | [jobmatch-agent](https://github.com/atharv09738/jobmatch-agent) | Conversational product — persistent preferences, validated `MatchReport` output |
+| ② Search Engine | [jobmatch-search-engine](https://github.com/atharv09738/jobmatch-search-engine) | Retrieval brain — hybrid dense + BM25, RRF fusion, cross-encoder reranking, personalisation |
 | ③ Eval Harness — **this repo** | — | Quality gate — golden set, LLM judge, retrieval metrics, scorecard, CI |
 
 The harness consumes the agent's exact output contract (`job_id`, `title`,
@@ -42,6 +42,21 @@ reproducible number that any reviewer can rerun.
 | Working from raw documentation | The `z-ai` judge adapter was built from the CLI's `--help` and wraps `choices[0].message.content` exactly |
 | Real data work | 48 hand-labelled cases over a 60-posting corpus, with explicit relevant and forbidden ids |
 | Shipping quality | CI gate, scorecard artifacts, and a patch that fixes a real production bug |
+
+---
+
+## 🧰 Technologies Used
+
+| Category | Technology | Role in this layer |
+|---|---|---|
+| Language | Python 3.10+ (CI runs 3.11) | the whole harness |
+| Contracts | Pydantic v2 | `GoldenCase`, `Match`, `Judgement`, `Scorecard` — validated schemas, strict JSON in and out |
+| LLM-as-judge | z-ai CLI judge (`glm-4-plus`) · any OpenAI-compatible endpoint · deterministic offline judge | one written rubric for every judge; transport failures fall back offline and are recorded, never hidden |
+| Retrieval metrics | custom metric engine | P@5, Recall@5, MRR, Hit@5, dealbreaker compliance, latency p50/p95 |
+| Data | 48-case golden JSON + the shared 60-posting CSV | hand-labelled cases over the exact corpus layers ① and ② rank |
+| Reporting | Markdown + single-page HTML scorecard | `artifacts/scorecard.md` and `artifacts/scorecard.html` |
+| Testing | pytest (26 tests) | metrics, golden-set validation, judges, systems, scorecard, end-to-end |
+| CI | GitHub Actions (`eval-harness` workflow) | pytest → offline eval → quality gate (P@5 ≥ 0.45, compliance ≥ 0.70) → scorecard artifact |
 
 ---
 
@@ -345,8 +360,10 @@ python -m evalkit.cli scorecard \
 
 `.github/workflows/ci.yml` runs on every push and pull request:
 
-1. `pytest -q` - 26 tests covering metrics, golden-set validation, judges,
-   systems, scorecard and an end-to-end run.
+1. `python -m pytest -q` - 26 tests covering metrics, golden-set validation,
+   judges, systems, scorecard and an end-to-end run. A root `conftest.py`
+   keeps `evalkit` importable under any pytest invocation (bare `pytest`
+   does not put the repo root on `sys.path`).
 2. `python -m evalkit.cli run --judge offline --gate --min-p5 0.45 --min-compliance 0.70`
    - evaluates all three systems and builds the scorecard.
 3. Uploads `scorecard.html` and `scorecard.md` as build artifacts.
@@ -420,13 +437,13 @@ tests/
 ## Sources and provenance
 
 - Project 1 source and `MatchReport` contract:
-  [job-agent/jobagent/schema.py](https://github.com/atharv09738/Semantic-Job-Search-and-Matching/blob/main/job-agent/jobagent/schema.py)
+  [job-agent/jobagent/schema.py](https://github.com/atharv09738/jobmatch-search-engine/blob/main/job-agent/jobagent/schema.py)
 - Project 1 scoring logic:
-  [job-agent/jobagent/scoring.py](https://github.com/atharv09738/Semantic-Job-Search-and-Matching/blob/main/job-agent/jobagent/scoring.py)
+  [job-agent/jobagent/scoring.py](https://github.com/atharv09738/jobmatch-search-engine/blob/main/job-agent/jobagent/scoring.py)
 - Shared dataset:
-  [job-agent/data/postings.csv](https://github.com/atharv09738/Semantic-Job-Search-and-Matching/blob/main/job-agent/data/postings.csv)
+  [job-agent/data/postings.csv](https://github.com/atharv09738/jobmatch-search-engine/blob/main/job-agent/data/postings.csv)
 - Project 2 search API and measured latency:
-  [jobmatch-search-engine README](https://github.com/atharv09738/Semantic-Job-Search-and-Matching)
+  [jobmatch-search-engine README](https://github.com/atharv09738/jobmatch-search-engine)
 - Project 1 demo transcript (12 turns, 10 tool calls):
   `data/demo_transcript.json`
 
@@ -435,4 +452,4 @@ All scores in this README were produced by the commands above on 15 December
 is deterministic and runs in CI.
 
 ---
-**JobMatch system** · ① [jobmatch-agent](https://github.com/atharv09738/A-Conversational-Job-Match-Agent) · ② [jobmatch-search-engine](https://github.com/atharv09738/Semantic-Job-Search-and-Matching) · ③ **jobmatch-eval-harness** (this repo)
+**JobMatch system** · ① [jobmatch-agent](https://github.com/atharv09738/jobmatch-agent) · ② [jobmatch-search-engine](https://github.com/atharv09738/jobmatch-search-engine) · ③ **jobmatch-llm-eval-harness** (this repo)
