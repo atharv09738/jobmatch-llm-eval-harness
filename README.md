@@ -1,8 +1,11 @@
-# Job-Match Eval Kit
+# 🧪 JobMatch Eval Harness
 
-**Project 3 of the three-project portfolio: an LLM evaluation harness for the Job-Match Agent.**
+**Layer 3 of 3 — the quality gate of the JobMatch system.**
 
 It answers one question on every commit: *did the agent get better or worse, and can you prove it?*
+
+> **Part of the JobMatch system — three repos, one product.**
+> ① [jobmatch-agent](https://github.com/atharv09738/A-Conversational-Job-Match-Agent) — the conversational product · ② [jobmatch-search-engine](https://github.com/atharv09738/Semantic-Job-Search-and-Matching) — the retrieval engine · ③ **this repo — the quality gate**
 
 - **48 hand-labelled golden cases**, including 20 with explicit dealbreaker violations and 1 honest no-match case.
 - **LLM-as-judge** with a written 1-5 rubric for faithfulness, dealbreaker compliance and reason quality.
@@ -11,17 +14,17 @@ It answers one question on every commit: *did the agent get better or worse, and
 - **A real failure found and fixed**: 24 unflagged dealbreaker violations → 0.
 - **CI** that runs the whole harness offline, with no API key.
 
-| Project | Repo | What it does |
+| Layer | Repo | Role |
 |---|---|---|
-| 1 | [A-Conversational-Job-Match-Agent](https://github.com/atharv09738/A-Conversational-Job-Match-Agent) | Conversational agent, persistent preferences, validated `MatchReport` output |
-| 2 | [Semantic-Job-Search-and-Matching](https://github.com/atharv09738/Semantic-Job-Search-and-Matching) | Hybrid dense + BM25 search, RRF fusion, cross-encoder reranking, personalisation |
-| 3 | **this repo** | Golden set, LLM judge, retrieval metrics, scorecard, CI |
+| ① Agent | [jobmatch-agent](https://github.com/atharv09738/A-Conversational-Job-Match-Agent) | Conversational product — persistent preferences, validated `MatchReport` output |
+| ② Search Engine | [jobmatch-search-engine](https://github.com/atharv09738/Semantic-Job-Search-and-Matching) | Retrieval brain — hybrid dense + BM25, RRF fusion, cross-encoder reranking, personalisation |
+| ③ Eval Harness — **this repo** | — | Quality gate — golden set, LLM judge, retrieval metrics, scorecard, CI |
 
-The harness consumes Project 1's exact output contract (`job_id`, `title`,
+The harness consumes the agent's exact output contract (`job_id`, `title`,
 `company`, `location`, `fit_score`, `reasons`, `warnings`, `skills`), so the
 agent's JSON drops in without transformation. The retrieval metrics are
 computed on the ranked output, whether it comes from the agent's keyword
-backend or Project 2's hybrid engine.
+backend or the search engine's hybrid retrieval (Layer ②).
 
 ---
 
@@ -29,7 +32,7 @@ backend or Project 2's hybrid engine.
 
 A job-match agent is only as trustworthy as its retrieval quality and its
 honesty about hard constraints - and neither can be judged by eyeballing a few
-conversations. Projects 1 and 2 cover the product and the retrieval stack.
+conversations. Layers 1 and 2 cover the product and the retrieval stack.
 This project is the quality backbone: it turns "the agent seems okay" into a
 reproducible number that any reviewer can rerun.
 
@@ -307,7 +310,7 @@ Project 1 repo. To evaluate the real agent, export its search tool's output:
 
 ```bash
 python scripts/collect_agent_predictions.py \
-  --agent-root /path/to/Semantic-Job-Search-and-Matching/job-agent \
+  --agent-root /path/to/jobmatch-search-engine/job-agent \
   --out predictions/agent_live.json
 
 python -m evalkit.cli evaluate \
@@ -423,10 +426,13 @@ tests/
 - Shared dataset:
   [job-agent/data/postings.csv](https://github.com/atharv09738/Semantic-Job-Search-and-Matching/blob/main/job-agent/data/postings.csv)
 - Project 2 search API and measured latency:
-  [Semantic-Job-Search-and-Matching README](https://github.com/atharv09738/Semantic-Job-Search-and-Matching)
+  [jobmatch-search-engine README](https://github.com/atharv09738/Semantic-Job-Search-and-Matching)
 - Project 1 demo transcript (12 turns, 10 tool calls):
   `data/demo_transcript.json`
 
 All scores in this README were produced by the commands above on 15 December
 2026. The z-ai judge is `glm-4-plus` through the local CLI; the offline judge
 is deterministic and runs in CI.
+
+---
+**JobMatch system** · ① [jobmatch-agent](https://github.com/atharv09738/A-Conversational-Job-Match-Agent) · ② [jobmatch-search-engine](https://github.com/atharv09738/Semantic-Job-Search-and-Matching) · ③ **jobmatch-eval-harness** (this repo)
